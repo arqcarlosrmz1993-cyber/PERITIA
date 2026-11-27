@@ -1,0 +1,43 @@
+# Publica automaticamente un Release de Peritia cuando Sam sube un instalador nuevo
+# a la carpeta instaladores/ (la version sale de version.txt).
+# Solo se conserva el Release mas reciente: los anteriores (y sus etiquetas) se borran.
+name: Publicar Peritia
+
+on:
+  push:
+    branches: [main]
+    paths: ['instaladores/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Crear el Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=$(grep -i '^version=' version.txt | cut -d= -f2 | tr -d '\r ')
+          T="v$V"
+          if gh release view "$T" >/dev/null 2>&1; then
+            echo "El Release $T ya existe"
+          else
+            ARCH="instaladores/Peritia_Setup_${V}.exe"
+            [ -f "instaladores/Peritia_Setup_${V}.zip" ] && ARCH="$ARCH instaladores/Peritia_Setup_${V}.zip"
+            gh release create "$T" $ARCH --title "Peritia $V" --notes-file instaladores/notas.md --latest
+          fi
+      - name: Borrar los Releases anteriores
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=$(grep -i '^version=' version.txt | cut -d= -f2 | tr -d '\r ')
+          for t in $(gh release list --limit 100 --json tagName --jq '.[].tagName'); do
+            if [ "$t" != "v$V" ]; then gh release delete "$t" --yes --cleanup-tag; fi
+          done
+          for t in $(git ls-remote --tags origin | sed 's#.*refs/tags/##' | grep -v '\^{}' ); do
+            if [ "$t" != "v$V" ]; then git push origin --delete "$t" || true; fi
+          done
