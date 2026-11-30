@@ -1,9 +1,8 @@
-Peritia 1.9.0
+Peritia 1.10.0
 
-- Nuevo panel "Agrario y SIG" en la pestaña PERITIA.
-- Situación del predio: revisa si el predio cae en un poblado regularizado por el INSUS (todo el país) o en el perímetro de un núcleo agrario del RAN (Morelos). Se revisa sola al generar cada plano y aparece en el reporte.
-- PROCEDE: índice de los núcleos de la carpeta de PROCEDE de cada perito, búsqueda por punto y sobreposición de parcelas, solares, colindancias y vértices geodésicos, con ajuste de ITRF92 (1988.0) a ITRF2008 (2010.0). Peritia no incluye planos de PROCEDE.
-- Replanteo: exporta los vértices seleccionados a CSV para replantear con Emlid Flow.
-- QGIS: abre el predio en QGIS.
-- Corrección: cada dibujo recuerda su propia zona UTM.
+- Nuevo: Capas del RAN por estado (botón "Capas RAN"). Descarga una sola vez, de los datos abiertos del RAN, los núcleos agrarios con su nombre, las tierras de uso común, las zonas parceladas y los asentamientos humanos. Morelos ya viene incluido.
+- Situación del predio mejorada: nombre del núcleo agrario, municipio, tipo, clave y programa, y si el predio cae en uso común, zona parcelada o asentamiento humano, además de los poblados regularizados por el INSUS.
+- Nuevo: Expropiación desde decreto. Se pega el cuadro de construcción del DOF y Peritia dibuja el polígono expropiado y calcula la superficie afectada y la remanente del predio.
+- QGIS completo: abre el predio con la ortofoto del INEGI, OpenStreetMap y las capas agrarias cercanas, ya acercado.
+- Corrección: hectáreas y coordenadas siempre con sus decimales (0-30-00.00 ha).
 - Privacidad: el instalador no incluye perfiles, logos, sellos ni firmas de ningún perito.
