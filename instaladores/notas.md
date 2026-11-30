@@ -1,6 +1,9 @@
-Peritia 1.8.0
+Peritia 1.9.0
 
-- Nuevo: zona UTM automática. Con las longitudes del CSV (Emlid Flow las incluye) Peritia detecta la zona real del levantamiento (11 a 16) y la usa en todo el plano y en el pie.
-- Nuevo: más formatos de entrada. Lee archivos de otros GNSS y de estación total, separados por coma, punto y coma, tabulador o espacios, con encabezados en español o inglés; sin encabezado reconoce solo el orden PENZD o PNEZD.
-- Nuevo: Cambio ITRF (PERITIA-ITRF). Convierte entre ITRF92 época 1988.0 e ITRF2008 época 2010.0, en ambos sentidos, por modelo (parámetros IERS y placas tectónicas ITRF2008-PMM) o por puntos de liga (traslación o Helmert 2D). Genera el CSV convertido y una tabla de diferencias vértice por vértice.
+- Nuevo panel "Agrario y SIG" en la pestaña PERITIA.
+- Situación del predio: revisa si el predio cae en un poblado regularizado por el INSUS (todo el país) o en el perímetro de un núcleo agrario del RAN (Morelos). Se revisa sola al generar cada plano y aparece en el reporte.
+- PROCEDE: índice de los núcleos de la carpeta de PROCEDE de cada perito, búsqueda por punto y sobreposición de parcelas, solares, colindancias y vértices geodésicos, con ajuste de ITRF92 (1988.0) a ITRF2008 (2010.0). Peritia no incluye planos de PROCEDE.
+- Replanteo: exporta los vértices seleccionados a CSV para replantear con Emlid Flow.
+- QGIS: abre el predio en QGIS.
+- Corrección: cada dibujo recuerda su propia zona UTM.
 - Privacidad: el instalador no incluye perfiles, logos, sellos ni firmas de ningún perito.
