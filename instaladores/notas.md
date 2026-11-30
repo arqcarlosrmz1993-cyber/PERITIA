@@ -1,6 +1,12 @@
-Peritia 1.11.0
+Peritia 1.12.1
 
-- Nuevo: Dibujar zona (botón "Dibujar zona" en Agrario y SIG). Se señala el predio y Peritia dibuja en AutoCAD, en coordenadas UTM sobre el levantamiento, las expropiaciones regularizadas por el INSUS/CORETT, los núcleos agrarios del RAN con sus tierras de uso común, zonas parceladas y asentamientos humanos, y el plano de PROCEDE del núcleo ya ajustado a ITRF2008.
-- Trabajo limpio: cada expropiación y cada núcleo llevan una clave corta (E1, N1…) que no se encima, y a un lado queda el cuadro SIMBOLOGÍA Y REFERENCIAS con el significado de cada color y la descripción de cada clave.
-- PROCEDE: colores sin repetidos y textos en su propia capa, a escala.
-- Privacidad: el instalador y el perfil inicial ya no incluyen datos de ningún perito.
+- Mucho más rápido: el plano se procesa en segundos. El croquis se descarga mientras usted escribe las colindancias y la situación agraria lee solo la zona del predio.
+- Croquis con el mapa de calles del INEGI (manzanas, calles y sus nombres), sin foto satelital, con el polígono real del predio en rojo.
+- QGIS abre solo el predio sobre el mapa de calles; la ortofoto y las capas agrarias quedan apagadas y se pueden prender.
+- Cuadro de proyección UTM solo cuando usted lo marca; nueva casilla para revisar la situación agraria.
+- "Perito designado por" con lista (Parte Actora, Parte Demandada, H. Juzgado y más) o escritura manual.
+- Licencia por computadora: botón Licencia para activar Peritia con su clave.
+- Nuevo botón Reportar: envíe errores o sugerencias por WhatsApp.
+- El reporte de cada plano indica cuánto tardó cada etapa.
+
+Autor y creador: Arq. Carlos Humberto Ramírez Ramírez. Todos los derechos reservados.
