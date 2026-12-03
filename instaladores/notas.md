@@ -1,6 +1,7 @@
-Peritia 1.12.2
+Peritia 1.12.3
 
-- Corregido el error "tipo de argumento erróneo: consp 14" al usar Plano existente o Editar hoja en dibujos donde Peritia ya había guardado la zona UTM.
-- Nueva casilla en el Paso 1: "Superficie también en hectáreas". Si la desmarca, la superficie sale solo en m² (letrero del predio, cuadro de construcción y pie de plano). Peritia recuerda su elección.
+- La base GNSS ya no se toma como vértice: si el levantamiento no trae códigos de vértice (VER, VBA, VCE, VMA, MOJ) y el lindero se midió como barda, cerca o malla, la base (BASE), los puntos de referencia y los de detalle (postes, árboles, registros...) quedan fuera del polígono.
+- El reporte indica qué puntos se tomaron como vértices y cuáles no.
+- Aviso cuando un vértice viene en FLOAT en lugar de FIX.
 
 Autor y creador: Arq. Carlos Humberto Ramírez Ramírez. Todos los derechos reservados.
