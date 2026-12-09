@@ -1,7 +1,9 @@
-Peritia 1.12.3
+Peritia 1.13.0
 
-- La base GNSS ya no se toma como vértice: si el levantamiento no trae códigos de vértice (VER, VBA, VCE, VMA, MOJ) y el lindero se midió como barda, cerca o malla, la base (BASE), los puntos de referencia y los de detalle (postes, árboles, registros...) quedan fuera del polígono.
-- El reporte indica qué puntos se tomaron como vértices y cuáles no.
-- Aviso cuando un vértice viene en FLOAT en lugar de FIX.
+- Totalidad y partición en un solo plano: en Plano existente (o Editar hoja), Peritia pregunta si se muestran en la hoja otras fracciones ya hechas; se encierran con una ventana.
+- La totalidad lleva su cuadro de construcción y las fracciones sus medidas, nombre, superficie y colindantes de afuera, todo al tamaño de esa hoja.
+- Si las fracciones son una copia de la totalidad movida a un lado, sus lados de afuera toman el colindante de la totalidad.
+- Cuadro de fracciones con superficie, porcentaje y suma.
+- Al editar la hoja: Mantener, Cambiar o Quitar las fracciones.
 
 Autor y creador: Arq. Carlos Humberto Ramírez Ramírez. Todos los derechos reservados.
