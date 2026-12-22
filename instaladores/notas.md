@@ -1,9 +1,10 @@
-Peritia 1.13.0
+Peritia 1.15.0
 
-- Totalidad y partición en un solo plano: en Plano existente (o Editar hoja), Peritia pregunta si se muestran en la hoja otras fracciones ya hechas; se encierran con una ventana.
-- La totalidad lleva su cuadro de construcción y las fracciones sus medidas, nombre, superficie y colindantes de afuera, todo al tamaño de esa hoja.
-- Si las fracciones son una copia de la totalidad movida a un lado, sus lados de afuera toman el colindante de la totalidad.
-- Cuadro de fracciones con superficie, porcentaje y suma.
-- Al editar la hoja: Mantener, Cambiar o Quitar las fracciones.
+- Dos pestañas en la cinta: PERITIA (topografía y peritajes) y ARQUITECTURA (planta, láminas y entrega).
+- Planta arquitectónica: muros con grosor y material, puertas, ventanas y ventanales, espacios con su superficie, e importación de Bosch MeasureOn.
+- Láminas: planta arquitectónica con cotas y cuadros, planta de conjunto, cuatro fachadas y cortes A-A' y B-B' (construcciones de un nivel). "Proyecto completo" las genera de una sola vez.
+- Enviar a SketchUp: modelo 3D con materiales (.dae y .dxf).
+- Biblioteca de bloques con vista previa y 60 bloques propios; se pueden agregar los suyos.
+- Los perfiles de perito y sus planos no se modifican.
 
 Autor y creador: Arq. Carlos Humberto Ramírez Ramírez. Todos los derechos reservados.
